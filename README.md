@@ -64,14 +64,3 @@ To mitigate ill-conditioned divergence, this script implements an automated **He
 * This control action restores numerical solvability, identifying the boundary operating conditions and preventing total mathematical collapse.
 
 ---
-
-## Repository Structure
-
-```text
-IEEE-39Bus-LoadFlow/
-├── project.m              # Core MATLAB solver script (includes automation for plots)
-├── Netdata_39bus.xlsx     # Grid parameters (Bus_Data and Line_Data sheets)
-├── README.md              # Documentation and mathematical formulation
-└── results/               # Generated simulation assets
-    ├── Result.xls         # Structured load flow output tables
-    └── Voltage_Profile.png # High-resolution visualization of system state variables
